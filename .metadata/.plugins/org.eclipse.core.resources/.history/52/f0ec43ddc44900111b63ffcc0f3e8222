@@ -1,0 +1,31 @@
+package com.kh.web.member.model.dto;
+
+import java.sql.Date;
+
+public class MemberDto {
+	private Long userNo;
+	// int vs long
+	// long vs Long
+	/*
+	 * userNo : 0
+	 * 
+	 * userNo : null
+	 */
+	private String userId;
+	private String userPwd;
+	private String userName;
+	private String email;
+	private Date enrollDate;
+	private Date modifyDate;
+	private String status;
+	
+	USER_NO NUMBER PRIMARY KEY,
+	USER_ID VARCHAR2(30) UNIQUE NOT NULL,
+	USER_PWD VACHAR2(30) NOT NULL,
+	USER_NAME NVARCHAR2(20) NOT NULL,
+	EMAIL VARCHAR2(30) NOT NULL,
+	ENROLL_DATE DATE DEFAULT SYSDATE,
+	MODIFY_DATE DATE DEFAULT SYSDATE,
+	STATUS CHAR(1) DEFAULT 'N' CHECK(STATUS IN('Y','N'))
+
+}

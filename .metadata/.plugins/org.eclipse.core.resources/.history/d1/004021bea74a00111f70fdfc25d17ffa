@@ -1,0 +1,33 @@
+package com.kh.web.member.controller;
+
+import java.io.IOException;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+@WebServlet("/delete.me")
+public class DeleteMemberController extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+       
+    public DeleteMemberController() {
+        super();
+    }
+
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		
+		// 회원 탈퇴
+		
+		// 값을 뽑고 -> 가공 -> 요청 처리 -> 반환결과 응답하면 지정
+		
+		// STATUS컬럼값을 Y로 변경
+			
+		
+	}
+
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		doGet(request, response);
+	}
+
+}

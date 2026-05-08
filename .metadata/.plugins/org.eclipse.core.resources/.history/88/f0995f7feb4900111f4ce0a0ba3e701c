@@ -1,0 +1,46 @@
+package com.kh.web.member.controller;
+
+import java.io.IOException;
+
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import com.kh.web.member.model.dto.MemberDto;
+import com.kh.web.member.model.service.MemberService;
+
+@WebServlet("/login.do")
+public class LoginController extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+       
+    public LoginController() {
+        super();
+    }
+
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		// 절차
+		// 1) GET? POST? => 인코딩
+		request.setCharacterEncoding("UTF-8");
+		
+		// 2) 요청 시 전달값이 있나? => POSt는 무조건 있음
+		String userId = request.getParameter("userId");
+		String userPwd = request.getParameter("userPwd");
+		
+		// 3) 가공
+		MemberDto member = new MemberDto();
+		member.setUserId(userId);
+		member.setUserPwd(userPwd);
+		
+		// 4) 요청처리 => Service단으로 전달 => 전통적인 session 방식 로그인 => 규모가 작은 프로젝트레서 구현됨
+		new MemberService().login(member);
+		
+	}
+
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+	
+		doGet(request, response);
+	}
+
+}

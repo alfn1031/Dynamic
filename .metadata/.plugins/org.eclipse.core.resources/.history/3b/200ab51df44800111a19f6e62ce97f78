@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HTML이다~</title>
+</head>
+<body>
+	<h1>웰컴파일입니다</h1>
+	
+	<pre>
+		서블릿이란?
+	</pre>
+	
+	<a href="http://localhost:8088/first/views/request_get.html">GET방식으로</a>
+
+</body>
+</html>
