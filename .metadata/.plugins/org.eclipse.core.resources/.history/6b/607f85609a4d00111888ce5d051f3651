@@ -1,0 +1,13 @@
+package com.kh.web.board.model.dto;
+
+public class AttachMentDto {
+	private Long fileNo;
+	private Long refBno;
+	private String originName;
+	private String changeName;
+	private String filePath;
+	private String boardType;
+	private String fileLevel;
+	private Date createDate;
+
+}

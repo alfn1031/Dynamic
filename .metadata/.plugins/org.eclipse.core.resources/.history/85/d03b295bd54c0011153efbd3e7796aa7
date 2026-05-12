@@ -1,0 +1,16 @@
+package com.kh.web.board.model.dto;
+
+public class BoardDto {
+	private Long boardNo;
+	private Long userNo;
+	private String boardTitle;
+	private String boardContent;
+	private Date createDate;
+	private Date modifyDate;
+	private int count;
+	private String status;
+	
+	
+	
+
+}

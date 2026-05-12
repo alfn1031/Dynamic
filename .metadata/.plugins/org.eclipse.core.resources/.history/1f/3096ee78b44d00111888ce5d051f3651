@@ -1,0 +1,7 @@
+package com.kh.web.board.model.dto;
+
+public class BoardResponse {
+	private BoardDto board;
+	private AttachmentDto attachment;
+
+}

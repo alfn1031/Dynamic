@@ -1,0 +1,14 @@
+package com.kh.web.board.model.service;
+
+import com.kh.web.board.model.dao.BoardDao;
+
+public class BoardService {
+	
+	private BoardDao bd = new BoardDao();
+	
+	public int selectBoardCount() {
+		
+		
+	}
+
+}

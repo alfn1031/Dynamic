@@ -1,0 +1,40 @@
+package com.kh.web.board.controller;
+
+import java.io.IOException;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+@WebServlet("/boards.do")
+public class BoardListController extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+       
+    public BoardListController() {
+        super();
+    }
+
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		
+		// - 페이징 처리 - 
+		// 필요한 변수들
+		int listCount; // 현재 게시판의 총 게시글 개수
+		// => WEB_BOARD테이블에서 COUNT(*) (STATUS='N') 조회
+		int currentPage; // 현재 사용자가 요청한 페이지
+		// => request.getParameter("page")로 뽑아서 씀
+		int pageLimit;
+		
+		
+		
+		
+		
+		
+		request.getRequestDispatcher("/WEB-INF/views/board/boards.jsp").forward(request, response);
+	}
+
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		doGet(request, response);
+	}
+
+}

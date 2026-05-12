@@ -1,0 +1,27 @@
+package com.kh.web.board.model.dto;
+
+public class BoardDto {
+	private Long boardNo;
+	private Long userNo;
+	private String boardTitle;
+	private String boardContent;
+	private Date createDate;
+	private Date modifyDate;
+	private int count;
+	private String status;
+	
+	
+	
+	
+	
+	
+	BOARD_NO NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	USER_NO NUMBER REFERENCES WEB_MEMBER,
+	BOARD_TITLE NVARCHAR2(50) NOT NULL,
+	BOARD_CONTENT NVARCHAR2(2000) NOT NULL,
+	CREATE_DATE DATE DEFAULT SYSDATE,
+	MODIFY_DATE DATE DEFAULT SYSDATE,
+	COUNT NUMBER DEFAULT 0,
+	STATUS CHAR(1) DEFAULT 'N' CHECK(STATUS IN ('Y', 'N'))
+
+}
