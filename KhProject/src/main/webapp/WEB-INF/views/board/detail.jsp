@@ -66,7 +66,7 @@
 		             style="background-color: #52b1ff; height: 40px; color: white; border: 0px solid #388E3C; opacity: 0.8"
 		          >목록</a>&nbsp;&nbsp;
 		          
-		         <c:if test="${ board.userNo eq uaerInfo.userNo }">
+		         <c:if test="${ board.userNo eq userInfo.userNo }">
 			       <a 
 			       	  class="btn" 
 			          href=""

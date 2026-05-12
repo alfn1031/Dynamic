@@ -41,7 +41,7 @@ public class BoardDeleteController extends HttpServlet {
 			
 			if(result > 0) {
 				// 성공했을때는?
-				session.setAttribute("alertMsg", "축하~");
+				session.setAttribute("alertMsg", "삭제 성공");
 				response.sendRedirect(request.getContextPath() + "/boards.do?page=1");
 			} else {
 				//실패했을떄는?
