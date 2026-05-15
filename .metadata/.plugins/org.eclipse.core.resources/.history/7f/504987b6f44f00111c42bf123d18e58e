@@ -1,0 +1,55 @@
+package com.kh.web.board.model.dto;
+
+import java.util.List;
+
+public class ImageResponse {
+	
+	private Long boardNo;
+	private String BoardTitle;
+	private String BoardContent;
+	private List<AttachmentDto> file;
+	
+	public ImageResponse() {
+		super();
+	}
+	public ImageResponse(Long boardNo, String boardTitle, String boardContent, List<AttachmentDto> file) {
+		super();
+		this.boardNo = boardNo;
+		BoardTitle = boardTitle;
+		BoardContent = boardContent;
+		this.file = file;
+	}
+	public Long getBoardNo() {
+		return boardNo;
+	}
+	public void setBoardNo(Long boardNo) {
+		this.boardNo = boardNo;
+	}
+	public String getBoardTitle() {
+		return BoardTitle;
+	}
+	public void setBoardTitle(String boardTitle) {
+		BoardTitle = boardTitle;
+	}
+	public String getBoardContent() {
+		return BoardContent;
+	}
+	public void setBoardContent(String boardContent) {
+		BoardContent = boardContent;
+	}
+	public List<AttachmentDto> getFile() {
+		return file;
+	}
+	public void setFile(List<AttachmentDto> file) {
+		this.file = file;
+	}
+	@Override
+	public String toString() {
+		return "ImageResponse [boardNo=" + boardNo + ", BoardTitle=" + BoardTitle + ", BoardContent=" + BoardContent
+				+ ", file=" + file + "]";
+	}
+	
+	
+	
+	
+}

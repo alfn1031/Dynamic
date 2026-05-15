@@ -1,0 +1,13 @@
+package com.kh.web.board.model.dto;
+
+import java.util.List;
+
+public class ImageResponse {
+	
+	private Long boardNo;
+	private String BoardTitle;
+	private String BoardContent;
+	private List<AttachmentDto> file;
+	
+	
+}

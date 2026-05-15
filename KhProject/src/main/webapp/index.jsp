@@ -25,6 +25,11 @@
 	 <jsp:include page="WEB-INF/views/include/footer.jsp" />
 	 
 	 
+	 <!-- 예고편 -->
+	 <a href="insert.notice">노티스 인서드</a>
+	 <hr>
+	 <a href="select,notice"> </a>
+	 
 	 
 </body>
 </html>

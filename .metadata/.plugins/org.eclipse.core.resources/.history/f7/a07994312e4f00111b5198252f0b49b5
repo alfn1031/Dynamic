@@ -1,0 +1,36 @@
+package com.kh.web.board.controller;
+
+import java.io.IOException;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+@WebServlet("/update-form.bo")
+public class BoardUpdateFormController extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+       
+    public BoardUpdateFormController() {
+        super();
+    }
+
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		
+		// 게시글 수정양식을 보여주기위한 서블릿
+		
+		Long boardNo = Long.parseLong(request.getParameter("boardNo"));
+		
+		HttpSession session = request.getSession();
+		
+		
+		
+		
+		
+	}
+
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		doGet(request, response);
+	}
+
+}

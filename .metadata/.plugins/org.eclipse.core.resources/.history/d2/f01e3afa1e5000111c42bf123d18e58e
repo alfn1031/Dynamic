@@ -1,0 +1,14 @@
+package com.kh.web.ajax.model.dto;
+
+import java.sql.Date;
+
+public class RepltDto {
+	private Long replyNo;
+	private Long replyBno;
+	private Long replyWriter;
+	private String replyContent;
+	private Date createDate;
+	private String status;
+	private String userName;
+	
+}
